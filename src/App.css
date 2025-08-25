@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: linear-gradient(rgb(59, 59, 138),rgb(189, 106, 189));
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card{
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px;
+  border-radius: 10px;
+  background-color: white;
+  max-width: 300px;
+  margin: 10px;
+}
+
+.cards{
+  padding: 10px;
+  padding-bottom: 10px; 
+}
+
+img{
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+}
